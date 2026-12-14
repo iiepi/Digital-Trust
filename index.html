@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#03050d" />
+    <meta
+      name="description"
+      content="Digital Trust — an interactive study of privacy governance and personal data protection, from collection through deletion."
+    />
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" as="image" href="./prism.webp" />
+    <title>Digital Trust — The Invisible Architecture</title>
+    <script type="module" crossorigin src="./assets/index-B0yvnN6J.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-lgidU2vK.css">
+  </head>
+  <body>
+    <a class="skip" href="#summary">Skip to executive summary</a>
+    <div class="space" aria-hidden="true">
+      <div id="aurora"></div>
+      <div id="prism">
+        <img src="./prism.webp" alt="" fetchpriority="high" />
+      </div>
+      <canvas id="field"></canvas>
+    </div>
+    <header>
+      <a href="#opening" class="brand"
+        ><img src="./mark.svg" width="40" height="40" alt="" />Digital Trust</a
+      >
+      <div class="tools">
+        <button
+          id="present"
+          aria-label="Presentation mode"
+          title="Presentation mode"
+          aria-pressed="false"
+        >
+          <i data-lucide="maximize"></i><span>Presentation mode</span>
+        </button>
+        <button id="menu" aria-haspopup="dialog">
+          Chapters <span class="bars"></span>
+        </button>
+      </div>
+      <div class="progress"></div>
+    </header>
+    <div class="dock">
+      <button aria-label="Toggle ambient sound" aria-pressed="false" id="sound">
+        <svg
+          viewBox="0 0 28 22"
+          width="26"
+          height="22"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+        >
+          <path d="M2 9v4M6 6v10M10 2v18M14 7v8M18 4v14M22 8v6M26 10v2" />
+        </svg>
+        <span>Sound off</span>
+      </button>
+      <button
+        id="pause"
+        title="Pause motion"
+        aria-label="Pause motion"
+        aria-pressed="false"
+      >
+        <i data-lucide="pause"></i><i data-lucide="play"></i>
+      </button>
+    </div>
+    <a class="location" href="#opening" aria-label="Back to opening"
+      ><span></span><i data-lucide="arrow-up"></i
+    ></a>
+    <main></main>
+    <dialog aria-label="Table of contents" data-lenis-prevent>
+      <div class="dialogbar">
+        <strong>Contents</strong
+        ><button id="close" aria-label="Close contents">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <nav aria-label="Document chapters"></nav>
+      <div class="dialogbar">
+        <button id="notes">
+          Speaker notes <i data-lucide="external-link"></i>
+        </button>
+        <a href="./report.pdf" target="_blank" rel="noopener"
+          >Original PDF <i data-lucide="arrow-up-right"></i
+        ></a>
+      </div>
+      <p class="keys">
+        0 – 7 &nbsp; Jump to a chapter &nbsp; · &nbsp; ← → &nbsp; Previous /
+        Next &nbsp; · &nbsp; Space &nbsp; Scroll
+      </p>
+    </dialog>
+  </body>
+</html>
